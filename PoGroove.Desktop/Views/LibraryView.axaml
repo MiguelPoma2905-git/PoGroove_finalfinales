@@ -1,0 +1,162 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:PoGroove.Desktop.ViewModels"
+             xmlns:models="using:PoGroove.Desktop.Models"
+             x:Class="PoGroove.Desktop.Views.LibraryView"
+             x:DataType="vm:LibraryViewModel">
+    
+    <Grid Background="{StaticResource PrimaryBackground}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="{StaticResource SecondaryBackground}"
+                Padding="20,16" BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="0,0,0,1">
+            <Grid ColumnDefinitions="*,Auto,Auto">
+                <TextBlock Grid.Column="0" Text="Tu Biblioteca" 
+                         FontSize="24" FontWeight="Bold"
+                         Foreground="{StaticResource TextPrimary}"
+                         VerticalAlignment="Center"/>
+                
+                  <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="12">
+                  <Button Content="Escanear Carpeta" Classes="secondary"
+                      Command="{Binding ScanFolderCommand}"
+                      IsEnabled="{Binding IsLoading, Converter={StaticResource InverseBooleanConverter}}"/>
+                    <Button Content="{Binding ViewMode, StringFormat='Vista: {0}'}" 
+                          Classes="secondary"
+                          Command="{Binding ToggleViewModeCommand}"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Contenido -->
+        <ScrollViewer Grid.Row="1" Padding="20">
+            <StackPanel Spacing="16">
+                <!-- Selected album header (Spotify-like) -->
+                <ContentControl Content="{Binding SelectedAlbum}">
+                    <ContentControl.ContentTemplate>
+                        <DataTemplate x:DataType="models:Album">
+                            <Border Background="{StaticResource SecondaryBackground}" CornerRadius="8" Padding="16" Margin="0,0,0,8">
+                                <Grid ColumnDefinitions="200, *" RowDefinitions="Auto">
+                                    <Border Width="200" Height="200" CornerRadius="8" ClipToBounds="True">
+                                        <Image Source="{Binding ArtworkPath}" Stretch="UniformToFill"/>
+                                    </Border>
+
+                                    <StackPanel Grid.Column="1" Margin="16,0" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding Name}" FontSize="28" FontWeight="Bold" Foreground="{StaticResource TextPrimary}"/>
+                                        <TextBlock Text="{Binding Artist}" FontSize="16" Foreground="{StaticResource TextSecondary}" Margin="0,8,0,0"/>
+                                        <StackPanel Orientation="Horizontal" Spacing="12" Margin="0,16,0,0">
+                                            <Button Content="Play" Classes="primary" Click="OnPlayAlbumClicked" CommandParameter="{Binding .}"/>
+                                            <Button Content="Back" Classes="secondary" Click="OnDeselectClicked"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ContentControl.ContentTemplate>
+                </ContentControl>
+
+                <!-- Búsqueda -->
+                <TextBox Classes="modern" Watermark="Buscar en tu biblioteca..."
+                       Text="{Binding SearchQuery}">
+                    <TextBox.ContextMenu>
+                        <ContextMenu>
+                            <MenuItem Header="Buscar" Command="{Binding SearchCommand}"/>
+                        </ContextMenu>
+                    </TextBox.ContextMenu>
+                </TextBox>
+
+                <!-- Grid de Álbumes -->
+                <ItemsControl x:Name="AlbumsList" ItemsSource="{Binding Albums}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <WrapPanel Orientation="Horizontal" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Width="180" Height="240" CornerRadius="12"
+                                    Background="{StaticResource SecondaryBackground}"
+                                    BorderBrush="{StaticResource BorderColor}"
+                                    BorderThickness="1"
+                                    Cursor="Hand">
+                                <Border.Styles>
+                                    <Style Selector="Border:hover">
+                                        <Setter Property="Background" Value="{StaticResource HighlightColor}"/>
+                                        <Setter Property="BorderBrush" Value="{StaticResource AccentColor}"/>
+                                    </Style>
+                                </Border.Styles>
+                                
+                                        <Button Background="Transparent" BorderThickness="0"
+                                            Click="OnAlbumClicked"
+                                            CommandParameter="{Binding}">
+                                    <StackPanel Spacing="8" Margin="12">
+                                        <Border Height="140" CornerRadius="8" ClipToBounds="True">
+                                                  <Image Source="{Binding ArtworkPath}" 
+                                                      Stretch="UniformToFill"/>
+                                        </Border>
+                                        
+                                        <StackPanel Spacing="4">
+                                            <TextBlock Text="{Binding Name}" 
+                                                     FontWeight="SemiBold"
+                                                     Foreground="{StaticResource TextPrimary}"
+                                                     TextWrapping="Wrap"
+                                                     MaxHeight="36"
+                                                     TextTrimming="CharacterEllipsis"/>
+                                            <TextBlock Text="{Binding Artist}" 
+                                                     Foreground="{StaticResource TextSecondary}"
+                                                     TextWrapping="Wrap"
+                                                     MaxHeight="20"
+                                                     TextTrimming="CharacterEllipsis"/>
+                                            <TextBlock Text="{Binding Year, StringFormat='{}{0}'}" 
+                                                     Foreground="{StaticResource TextMuted}"
+                                                     FontSize="11"/>
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Button>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <!-- Estado vacío -->
+                <Border x:Name="EmptyState" IsVisible="{Binding IsAlbumListEmpty}"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Margin="0,60" Padding="40" CornerRadius="12"
+                        Background="{StaticResource SecondaryBackground}">
+                    <StackPanel HorizontalAlignment="Center" Spacing="16">
+                        <Path Data="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"
+                              Fill="{StaticResource TextMuted}" Width="48" Height="48"
+                              HorizontalAlignment="Center"/>
+                        <TextBlock Text="Tu biblioteca está vacía" 
+                                 FontSize="18" FontWeight="SemiBold"
+                                 Foreground="{StaticResource TextPrimary}"
+                                 HorizontalAlignment="Center"/>
+                        <TextBlock Text="Escanea una carpeta con música para comenzar"
+                                 Foreground="{StaticResource TextSecondary}"
+                                 HorizontalAlignment="Center"
+                                 TextWrapping="Wrap" TextAlignment="Center"/>
+                        <Button Content="Escanear Carpeta Musical" Classes="primary"
+                              Command="{Binding ScanFolderCommand}"
+                              HorizontalAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Loading Overlay -->
+        <Border Grid.Row="0" Grid.RowSpan="2" Background="#80000000"
+                IsVisible="{Binding IsLoading}">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
+                <ProgressBar IsIndeterminate="True" Width="100" Height="4"
+                           Background="{StaticResource AccentColor}"/>
+                <TextBlock Text="Cargando..." Foreground="White"
+                         HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

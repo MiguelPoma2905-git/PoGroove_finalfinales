@@ -1,0 +1,73 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:PoGroove.Desktop.ViewModels"
+             x:Class="PoGroove.Desktop.Views.RegisterView"
+             x:DataType="vm:RegisterViewModel">
+    
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Background="{StaticResource PrimaryBackground}" 
+              HorizontalAlignment="Center" VerticalAlignment="Center"
+              Margin="20">
+            <Border Width="450" Padding="40" CornerRadius="16"
+                    Background="{StaticResource SecondaryBackground}"
+                    BorderBrush="{StaticResource BorderColor}"
+                    BorderThickness="1">
+                <StackPanel Spacing="20">
+                    <!-- Logo -->
+                    <StackPanel HorizontalAlignment="Center" Spacing="12">
+                        <Border Width="64" Height="64" CornerRadius="12"
+                                Background="{StaticResource AccentGradient}">
+                            <TextBlock Text="PG" FontSize="24" FontWeight="Bold"
+                                     Foreground="White" HorizontalAlignment="Center"
+                                     VerticalAlignment="Center"/>
+                        </Border>
+                        <TextBlock Text="Crear Cuenta" FontSize="28" FontWeight="Bold"
+                                 Foreground="{StaticResource TextPrimary}"
+                                 HorizontalAlignment="Center"/>
+                    </StackPanel>
+
+                    <!-- Formulario -->
+                    <StackPanel Spacing="16">
+                        <TextBox Classes="modern" Watermark="Nombre de usuario"
+                               Text="{Binding Username}"/>
+                        <TextBox Classes="modern" Watermark="Email"
+                               Text="{Binding Email}"/>
+                        <TextBox Classes="modern" Watermark="Contraseña" 
+                               PasswordChar="•"
+                               Text="{Binding Password}"/>
+                        
+                        <Border Background="{StaticResource TertiaryBackground}"
+                                CornerRadius="8" Padding="12,8">
+                            <Grid ColumnDefinitions="*,Auto">
+                                <TextBlock Grid.Column="0" Text="Seguridad de la contraseña:"
+                                         Foreground="{StaticResource TextSecondary}"
+                                         VerticalAlignment="Center"/>
+                                <TextBlock Grid.Column="1" Text="{Binding PasswordStrength}"
+                                         Foreground="{StaticResource TextAccent}"
+                                         FontWeight="SemiBold"
+                                         VerticalAlignment="Center"/>
+                            </Grid>
+                        </Border>
+                        
+                        <TextBox Classes="modern" Watermark="Confirmar contraseña" 
+                               PasswordChar="•"
+                               Text="{Binding ConfirmPassword}"/>
+                        
+                        <Button Classes="primary" Content="Crear Cuenta"
+                            Command="{Binding RegisterCommand}"
+                            IsEnabled="{Binding IsLoading, Converter={StaticResource InverseBooleanConverter}}"/>
+                        
+                        <TextBlock Text="{Binding ErrorMessage}" 
+                                 Foreground="{StaticResource ErrorColor}"
+                                 TextWrapping="Wrap"/>
+                    </StackPanel>
+
+                    <!-- Enlace -->
+                    <Button Content="¿Ya tienes cuenta? Inicia sesión"
+                          Classes="secondary"
+                          Command="{Binding NavigateToLoginCommand}"/>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

@@ -1,0 +1,243 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:PoGroove.Desktop.ViewModels"
+        xmlns:converters="using:PoGroove.Desktop.Converters"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1280" d:DesignHeight="720"
+        x:Class="PoGroove.Desktop.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="PoGroove" Width="1280" Height="720"
+        MinWidth="960" MinHeight="600"
+        Background="{StaticResource PrimaryBackground}">
+
+    <!-- Si es login, solo mostrar el contenido sin menús. Si no, mostrar todo con menús -->
+    <Panel>
+        <!-- Durante login: solo el contenido, sin menús ni barras -->
+        <ContentControl Content="{Binding CurrentView}" 
+                       IsVisible="{Binding CurrentView, Converter={StaticResource IsLoginViewConverter}}"
+                       HorizontalAlignment="Stretch" VerticalAlignment="Stretch"/>
+
+        <!-- Vista normal (no login): mostrar menús + contenido -->
+        <Panel IsVisible="{Binding CurrentView, Converter={StaticResource IsNotLoginViewConverter}}" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+            <Panel>
+                <!-- Sidebar de Navegación -->
+                <Border Width="240" HorizontalAlignment="Left"
+                        Background="{StaticResource SecondaryBackground}"
+                        BorderBrush="{StaticResource BorderColor}"
+                        BorderThickness="0,0,1,0">
+                    <StackPanel>
+                        <!-- Logo -->
+                        <Border Height="80" Padding="20">
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                <Border Width="40" Height="40" CornerRadius="8"
+                                        Background="{StaticResource AccentGradient}">
+                                    <TextBlock Text="PG" FontSize="18" FontWeight="Bold"
+                                             Foreground="White" HorizontalAlignment="Center"
+                                             VerticalAlignment="Center"/>
+                                </Border>
+                                <TextBlock Text="PoGroove" FontSize="20" FontWeight="Bold"
+                                         Foreground="{StaticResource TextPrimary}"
+                                         Margin="12,0,0,0" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Usuario -->
+                        <Border Margin="16,8" Padding="12" CornerRadius="8"
+                                Background="{StaticResource HighlightColor}">
+                            <StackPanel>
+                                <TextBlock Text="{Binding UserName}" 
+                                         FontWeight="SemiBold"
+                                         Foreground="{StaticResource TextPrimary}"/>
+                                <TextBlock Text="{Binding UserEmail}" 
+                                         FontSize="11"
+                                         Foreground="{StaticResource TextSecondary}"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Navegación Principal -->
+                        <StackPanel Margin="0,16,0,0">
+                            <Button Classes="nav" Command="{Binding NavigateToLibraryCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z" 
+                                          Fill="{StaticResource LightAccent}" Width="20" Height="20"/>
+                                    <TextBlock Text="Biblioteca" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Classes="nav" Command="{Binding NavigateToPlayerCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M8 5v14l11-7z" 
+                                          Fill="{StaticResource LightAccent}" Width="20" Height="20"/>
+                                    <TextBlock Text="Reproductor" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Classes="nav" Command="{Binding NavigateToEqualizerCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M3 9h4v12H3zm14-4h-4v16h4zM9 3H5v18h4z" 
+                                          Fill="{StaticResource LightAccent}" Width="20" Height="20"/>
+                                    <TextBlock Text="Ecualizador" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Classes="nav" Command="{Binding NavigateToUpHighCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" 
+                                          Fill="{StaticResource LightAccent}" Width="20" Height="20"/>
+                                    <TextBlock Text="Up High" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+
+                            <Button Classes="nav" Command="{Binding NavigateToStatsCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z" 
+                                          Fill="{StaticResource LightAccent}" Width="20" Height="20"/>
+                                    <TextBlock Text="Estadísticas" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </StackPanel>
+
+                        <!-- Espacio flexible -->
+                        <StackPanel VerticalAlignment="Bottom" Margin="0,0,0,16">
+                            <!-- Botón Atrás -->
+                            <Button Classes="nav" Command="{Binding GoBackCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" 
+                                          Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                    <TextBlock Text="Atrás" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+
+                            <!-- Botón Cerrar Sesión -->
+                            <Button Classes="nav" Command="{Binding LogoutCommand}">
+                                <StackPanel Orientation="Horizontal">
+                                    <Path Data="M17 7l-1.41 1.41L18.17 11H8v2h10.17l-2.58 2.58L17 17l5-5zM4 5h8V3H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h8v-2H4V5z" 
+                                          Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                    <TextBlock Text="Cerrar Sesión" Margin="12,0,0,0" VerticalAlignment="Center"/>
+                                </StackPanel>
+                            </Button>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- Contenido Principal -->
+                <DockPanel Margin="240,0,0,0">
+                    <!-- Barra Superior -->
+                    <Border DockPanel.Dock="Top" Height="60"
+                            Background="{StaticResource SecondaryBackground}"
+                            BorderBrush="{StaticResource BorderColor}"
+                            BorderThickness="0,0,0,1">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <!-- Título de Vista Actual -->
+                            <TextBlock Grid.Column="0" Text="{Binding CurrentViewTitle}"
+                                     FontSize="18" FontWeight="SemiBold"
+                                     Foreground="{StaticResource TextPrimary}"
+                                     VerticalAlignment="Center" Margin="20,0"/>
+                            
+                            <!-- Botones Usuario -->
+                            <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,0,20,0">
+                                <Button Classes="icon">
+                                    <Path Data="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                                          Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                </Button>
+                                <Button Classes="icon" Margin="8,0">
+                                    <Path Data="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z"
+                                          Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                </Button>
+                            </StackPanel>
+                            <!-- Notification Toast (top-right) -->
+                            <Border Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,140,0"
+                                    Background="{StaticResource AccentColor}" CornerRadius="6" Padding="8" IsVisible="{Binding NotificationVisible}">
+                                <TextBlock Text="{Binding NotificationMessage}" Foreground="White"/> 
+                            </Border>
+                        </Grid>
+                    </Border>
+
+                    <!-- Player Bar (Inferior) -->
+                    <Border DockPanel.Dock="Bottom" Height="90"
+                            Background="{StaticResource SecondaryBackground}"
+                            BorderBrush="{StaticResource BorderColor}"
+                            BorderThickness="0,1,0,0">
+                        <Grid ColumnDefinitions="300,*,300">
+                            <!-- Info de la canción -->
+                            <StackPanel Grid.Column="0" Orientation="Horizontal" Margin="20,0">
+                                <Border Width="60" Height="60" CornerRadius="6" ClipToBounds="True"
+                                        Background="{StaticResource TertiaryBackground}">
+                                    <Image Source="{Binding CurrentSong.AlbumArt}" Stretch="UniformToFill"/>
+                                </Border>
+                                <StackPanel Margin="12,0,0,0" VerticalAlignment="Center">
+                                    <TextBlock Text="{Binding CurrentSong.Title}" 
+                                             FontWeight="SemiBold"
+                                             Foreground="{StaticResource TextPrimary}"/>
+                                    <TextBlock Text="{Binding CurrentSong.Artist}" 
+                                             FontSize="12"
+                                             Foreground="{StaticResource TextSecondary}"/>
+                                </StackPanel>
+                            </StackPanel>
+
+                            <!-- Controles de reproducción -->
+                            <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="16">
+                                    <Button Classes="icon" Command="{Binding ShuffleCommand}">
+                                        <Path Data="M10.59 9.17L5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41l-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z"
+                                              Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                    </Button>
+                                    <Button Classes="icon" Command="{Binding PreviousCommand}">
+                                        <Path Data="M6 6h2v12H6zm3.5 6l8.5 6V6z"
+                                              Fill="{StaticResource TextPrimary}" Width="24" Height="24"/>
+                                    </Button>
+                                    <Button Classes="icon" Width="48" Height="48"
+                                            Background="{StaticResource AccentColor}"
+                                            CornerRadius="24"
+                                            Command="{Binding PlayPauseCommand}">
+                                        <Path Data="{Binding IsPlaying, Converter={StaticResource PlayPauseIconConverter}}"
+                                              Fill="White" Width="24" Height="24"/>
+                                    </Button>
+                                    <Button Classes="icon" Command="{Binding NextCommand}">
+                                        <Path Data="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"
+                                              Fill="{StaticResource TextPrimary}" Width="24" Height="24"/>
+                                    </Button>
+                                    <Button Classes="icon" Command="{Binding RepeatCommand}">
+                                        <Path Data="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"
+                                              Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                    </Button>
+                                </StackPanel>
+                                
+                                <!-- Barra de progreso -->
+                                <Grid ColumnDefinitions="Auto,*,Auto" Margin="0,8,0,0">
+                                    <TextBlock Grid.Column="0" Text="{Binding CurrentTime}" 
+                                             FontSize="11" Foreground="{StaticResource TextSecondary}"/>
+                                    <Slider Grid.Column="1" Margin="12,0" 
+                                            Minimum="0" Maximum="{Binding TotalDuration}"
+                                            Value="{Binding CurrentPosition}"/>
+                                    <TextBlock Grid.Column="2" Text="{Binding TotalTime}" 
+                                             FontSize="11" Foreground="{StaticResource TextSecondary}"/>
+                                </Grid>
+                            </StackPanel>
+
+                            <!-- Volumen y extras -->
+                            <StackPanel Grid.Column="2" Orientation="Horizontal" 
+                                      HorizontalAlignment="Right" Margin="0,0,20,0">
+                                <Button Classes="icon">
+                                    <Path Data="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"
+                                          Fill="{StaticResource TextSecondary}" Width="20" Height="20"/>
+                                </Button>
+                                <Slider Width="120" Margin="8,0"
+                                        Minimum="0" Maximum="100"
+                                        Value="{Binding Volume}"/>
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <!-- Área de contenido (vistas cambiantes) -->
+                    <ContentControl Content="{Binding CurrentView}"/>
+                </DockPanel>
+            </Panel>
+        </Panel>
+    </Panel>
+</Window>

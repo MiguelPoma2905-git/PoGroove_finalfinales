@@ -1,0 +1,144 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:PoGroove.Desktop.ViewModels"
+             x:Class="PoGroove.Desktop.Views.StatsView"
+             x:DataType="vm:StatsViewModel">
+    
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Spacing="20" Margin="20">
+            <!-- Header -->
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Grid.Column="0" Spacing="8">
+                    <TextBlock Text="Estadísticas de Escucha" FontSize="24" FontWeight="Bold"
+                             Foreground="{StaticResource TextPrimary}"/>
+                    <TextBlock Text="Analiza tus hábitos de escucha y descubrimientos musicales"
+                             Foreground="{StaticResource TextSecondary}"/>
+                </StackPanel>
+                
+                <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="12">
+                    <ComboBox ItemsSource="{Binding Periods}" 
+                            SelectedItem="{Binding SelectedPeriod}"
+                            Width="120"/>
+                    <Button Content="Exportar" Classes="secondary"
+                          Command="{Binding ExportStatsCommand}"/>
+                    <Button Content="Sincronizar Web" Classes="primary"
+                          Command="{Binding SyncWithWebCommand}"/>
+                </StackPanel>
+            </Grid>
+
+            <!-- Estadísticas Generales -->
+            <Border Background="{StaticResource SecondaryBackground}" 
+                    CornerRadius="8" Padding="20">
+                <Grid ColumnDefinitions="*,*,*,*">
+                    <!-- Total Reproducciones -->
+                    <StackPanel Grid.Column="0" HorizontalAlignment="Center" Spacing="4">
+                        <TextBlock Text="{Binding TotalPlays}" FontSize="32" FontWeight="Bold"
+                                 Foreground="{StaticResource AccentColor}"/>
+                        <TextBlock Text="Reproducciones" FontSize="12"
+                                 Foreground="{StaticResource TextSecondary}"/>
+                    </StackPanel>
+
+                    <!-- Tiempo Total -->
+                    <StackPanel Grid.Column="1" HorizontalAlignment="Center" Spacing="4">
+                        <TextBlock Text="{Binding TotalListeningTime}" FontSize="32" FontWeight="Bold"
+                                 Foreground="{StaticResource AccentColor}"/>
+                        <TextBlock Text="Tiempo Escuchado" FontSize="12"
+                                 Foreground="{StaticResource TextSecondary}"/>
+                    </StackPanel>
+
+                    <!-- Canciones Únicas -->
+                    <StackPanel Grid.Column="2" HorizontalAlignment="Center" Spacing="4">
+                        <TextBlock Text="{Binding UniqueTracks}" FontSize="32" FontWeight="Bold"
+                                 Foreground="{StaticResource AccentColor}"/>
+                        <TextBlock Text="Canciones Únicas" FontSize="12"
+                                 Foreground="{StaticResource TextSecondary}"/>
+                    </StackPanel>
+
+                    <!-- Género Principal -->
+                    <StackPanel Grid.Column="3" HorizontalAlignment="Center" Spacing="4">
+                        <TextBlock Text="Rock" FontSize="32" FontWeight="Bold"
+                                 Foreground="{StaticResource AccentColor}"/>
+                        <TextBlock Text="Género Principal" FontSize="12"
+                                 Foreground="{StaticResource TextSecondary}"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Grid ColumnDefinitions="*,*">
+                <!-- Top Canciones -->
+                <Border Grid.Column="0" Background="{StaticResource SecondaryBackground}" 
+                        CornerRadius="8" Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="Top Canciones" FontWeight="SemiBold"
+                                 Foreground="{StaticResource TextPrimary}"/>
+                        
+                        <ItemsControl ItemsSource="{Binding TopTracks}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Padding="12,8" Margin="0,4" CornerRadius="6"
+                                            Background="{StaticResource TertiaryBackground}">
+                                        <Grid ColumnDefinitions="Auto,*,Auto">
+                                            <TextBlock Grid.Column="0" Text=""
+                                                     Foreground="{StaticResource TextMuted}"
+                                                     VerticalAlignment="Center" Margin="0,0,12,0"/>
+                                            
+                                            <StackPanel Grid.Column="1">
+                                                <TextBlock Text="{Binding Title}" 
+                                                         Foreground="{StaticResource TextPrimary}"
+                                                         FontWeight="SemiBold"/>
+                                                <TextBlock Text="{Binding Artist}" 
+                                                         Foreground="{StaticResource TextSecondary}"
+                                                         FontSize="11"/>
+                                            </StackPanel>
+                                            
+                                            <TextBlock Grid.Column="2" Text="{Binding PlayCount, StringFormat='{}{0} plays'}"
+                                                     Foreground="{StaticResource TextMuted}"
+                                                     FontSize="11" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+
+                <!-- Top Álbumes -->
+                <Border Grid.Column="1" Background="{StaticResource SecondaryBackground}" 
+                        CornerRadius="8" Padding="16">
+                    <StackPanel Spacing="12">
+                        <TextBlock Text="Top Álbumes" FontWeight="SemiBold"
+                                 Foreground="{StaticResource TextPrimary}"/>
+                        
+                        <ItemsControl ItemsSource="{Binding TopAlbums}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Padding="12,8" Margin="0,4" CornerRadius="6"
+                                            Background="{StaticResource TertiaryBackground}">
+                                        <Grid ColumnDefinitions="Auto,*,Auto">
+                                            <TextBlock Grid.Column="0" Text=""
+                                                     Foreground="{StaticResource TextMuted}"
+                                                     VerticalAlignment="Center" Margin="0,0,12,0"/>
+                                            
+                                            <StackPanel Grid.Column="1">
+                                                <TextBlock Text="{Binding Name}" 
+                                                         Foreground="{StaticResource TextPrimary}"
+                                                         FontWeight="SemiBold"/>
+                                                <TextBlock Text="{Binding Artist}" 
+                                                         Foreground="{StaticResource TextSecondary}"
+                                                         FontSize="11"/>
+                                            </StackPanel>
+                                            
+                                            <TextBlock Grid.Column="2" Text="{Binding PlayCount, StringFormat='{}{0} plays'}"
+                                                     Foreground="{StaticResource TextMuted}"
+                                                     FontSize="11" VerticalAlignment="Center"/>
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

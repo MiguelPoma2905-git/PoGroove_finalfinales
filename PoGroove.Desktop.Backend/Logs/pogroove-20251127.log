@@ -1,0 +1,500 @@
+2025-11-27 10:25:50.374 -04:00 [INF] Executed DbCommand (50ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 10:25:50.447 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 10:25:50.508 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 10:25:50.553 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 10:25:50.556 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 10:25:50.570 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-27 10:25:50.598 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-27 10:25:50.786 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-27 10:25:50.789 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-27 10:25:50.791 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-27 10:25:50.792 -04:00 [INF] Hosting environment: Development
+2025-11-27 10:25:50.793 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\PoGroove.Desktop.Backend
+2025-11-27 10:26:04.388 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:26:04.462 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 76.907ms
+2025-11-27 10:26:04.596 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:26:04.657 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:26:04.689 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:26:04.773 -04:00 [INF] Login attempt for email: pomada2905@gmail.com
+2025-11-27 10:26:05.089 -04:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2025-11-27 10:26:05.172 -04:00 [INF] Executed DbCommand (24ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:26:06.370 -04:00 [WRN] Invalid password attempt for email: pomada2905@gmail.com
+2025-11-27 10:26:06.379 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:26:06.401 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1703.5534ms
+2025-11-27 10:26:06.403 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:26:06.413 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 400 null application/json; charset=utf-8 1816.5965ms
+2025-11-27 10:26:51.949 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:26:51.955 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 5.9514ms
+2025-11-27 10:26:51.958 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:26:51.973 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:26:51.977 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:26:52.089 -04:00 [INF] Login attempt for email: pomada2905@gmail.com
+2025-11-27 10:26:52.099 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:26:52.979 -04:00 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 10:26:53.942 -04:00 [INF] ✅ OTP email sent successfully to pomada2905@gmail.com
+2025-11-27 10:26:53.944 -04:00 [INF] OTP sent successfully to pomada2905@gmail.com for user Miguel Poma 2
+2025-11-27 10:26:53.957 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:26:53.969 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1988.1739ms
+2025-11-27 10:26:53.973 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:26:53.980 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 2021.3443ms
+2025-11-27 10:28:03.298 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/register - application/json; charset=utf-8 null
+2025-11-27 10:28:03.306 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/register - 307 0 null 8.4236ms
+2025-11-27 10:28:03.308 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/register - application/json; charset=utf-8 null
+2025-11-27 10:28:03.323 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Register (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:03.336 -04:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.RegisterResponse]] Register(PoGroove.Desktop.Backend.Controllers.RegisterRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:28:03.359 -04:00 [INF] Register attempt for user: Miguel3
+2025-11-27 10:28:03.391 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__username_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."Username" = @__username_0 AND u."IsActive")
+2025-11-27 10:28:03.401 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive")
+2025-11-27 10:28:04.127 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("CreatedAt", "Email", "IsActive", "IsVerified", "LastLogin", "PasswordHash", "UpdatedAt", "Username")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7)
+RETURNING "Id";
+2025-11-27 10:28:04.133 -04:00 [INF] User registered successfully: Miguel3
+2025-11-27 10:28:04.135 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.RegisterResponse'.
+2025-11-27 10:28:04.156 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Register (PoGroove.Desktop.Backend) in 817.7649ms
+2025-11-27 10:28:04.159 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Register (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:04.164 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/register - 200 null application/json; charset=utf-8 855.6505ms
+2025-11-27 10:28:05.044 -04:00 [INF] ✅ Welcome email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 10:28:29.458 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:29.465 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 6.9701ms
+2025-11-27 10:28:29.468 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:29.483 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:29.484 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:28:29.492 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 10:28:29.499 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:28:30.213 -04:00 [WRN] Invalid password attempt for email: miguelpoma2007@gmail.com
+2025-11-27 10:28:30.214 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:28:30.217 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 727.7537ms
+2025-11-27 10:28:30.219 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:30.220 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 400 null application/json; charset=utf-8 751.8933ms
+2025-11-27 10:28:36.203 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:36.208 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 4.429ms
+2025-11-27 10:28:36.209 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:36.222 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:36.235 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:28:36.244 -04:00 [INF] Login attempt for email: miguelpoma2905@gmail.com
+2025-11-27 10:28:36.252 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:28:36.258 -04:00 [WRN] Login attempt for non-existent email: miguelpoma2905@gmail.com
+2025-11-27 10:28:36.261 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:28:36.267 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 22.5647ms
+2025-11-27 10:28:36.271 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:36.273 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 400 null application/json; charset=utf-8 64.7817ms
+2025-11-27 10:28:36.940 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:36.944 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 4.1674ms
+2025-11-27 10:28:36.945 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:36.958 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:36.961 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:28:36.965 -04:00 [INF] Login attempt for email: miguelpoma2905@gmail.com
+2025-11-27 10:28:36.974 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:28:36.982 -04:00 [WRN] Login attempt for non-existent email: miguelpoma2905@gmail.com
+2025-11-27 10:28:36.984 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:28:36.989 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 25.0451ms
+2025-11-27 10:28:36.990 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:36.995 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 400 null application/json; charset=utf-8 49.3378ms
+2025-11-27 10:28:50.612 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:50.620 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 8.6494ms
+2025-11-27 10:28:50.622 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 10:28:50.637 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:50.639 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 10:28:50.647 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 10:28:50.653 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 10:28:51.439 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 10:28:52.120 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 10:28:52.122 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3
+2025-11-27 10:28:52.125 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 10:28:52.129 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1485.8149ms
+2025-11-27 10:28:52.134 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 10:28:52.137 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1515.3875ms
+2025-11-27 11:07:50.653 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:07:50.671 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 20.0541ms
+2025-11-27 11:07:50.738 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:07:50.746 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:07:50.753 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:07:50.778 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 11:07:50.881 -04:00 [INF] Executed DbCommand (32ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:07:51.546 -04:00 [WRN] Invalid password attempt for email: miguelpoma2007@gmail.com
+2025-11-27 11:07:51.555 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 11:07:51.556 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 801.3738ms
+2025-11-27 11:07:51.558 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:07:51.569 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 400 null application/json; charset=utf-8 831.1567ms
+2025-11-27 11:07:57.036 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:07:57.040 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 3.767ms
+2025-11-27 11:07:57.042 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:07:57.050 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:07:57.055 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:07:57.063 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 11:07:57.070 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:07:57.743 -04:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 11:07:58.405 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 11:07:58.418 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3
+2025-11-27 11:07:58.420 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 11:07:58.426 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1367.3245ms
+2025-11-27 11:07:58.431 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:07:58.432 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1389.9602ms
+2025-11-27 11:12:37.783 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:12:37.788 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 5.3176ms
+2025-11-27 11:12:37.870 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:12:37.874 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:12:37.876 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:12:37.881 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 11:12:37.899 -04:00 [INF] Executed DbCommand (14ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:12:38.727 -04:00 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 11:12:39.521 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 11:12:39.523 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3
+2025-11-27 11:12:39.528 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 11:12:39.531 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1652.8806ms
+2025-11-27 11:12:39.538 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:12:39.542 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1672.035ms
+2025-11-27 11:15:00.287 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:00.304 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 16.864ms
+2025-11-27 11:15:00.319 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:00.324 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:00.350 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:00.373 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:00.413 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 57.8936ms
+2025-11-27 11:15:00.415 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:00.417 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 97.8919ms
+2025-11-27 11:15:03.403 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:03.408 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.2535ms
+2025-11-27 11:15:03.409 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:03.430 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:03.431 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:03.437 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:03.440 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 4.5854ms
+2025-11-27 11:15:03.442 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:03.445 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 35.9807ms
+2025-11-27 11:15:11.948 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:11.953 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.5956ms
+2025-11-27 11:15:11.955 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:11.964 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:11.966 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:11.971 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:11.973 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 3.6757ms
+2025-11-27 11:15:11.975 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:11.978 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 23.4067ms
+2025-11-27 11:15:12.346 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.351 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.3751ms
+2025-11-27 11:15:12.352 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.363 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.366 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:12.371 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:12.374 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 4.3425ms
+2025-11-27 11:15:12.377 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.379 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 26.883ms
+2025-11-27 11:15:12.475 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.480 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.5525ms
+2025-11-27 11:15:12.481 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.494 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.496 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:12.501 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:12.505 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 5.3061ms
+2025-11-27 11:15:12.507 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.509 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 28.0109ms
+2025-11-27 11:15:12.666 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.671 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.0328ms
+2025-11-27 11:15:12.672 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.680 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.683 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:12.686 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:12.689 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 3.3094ms
+2025-11-27 11:15:12.693 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.695 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 23.7031ms
+2025-11-27 11:15:12.867 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.873 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 6.1327ms
+2025-11-27 11:15:12.874 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:12.882 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.884 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:12.890 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:12.893 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 5.7104ms
+2025-11-27 11:15:12.895 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:12.897 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 22.8582ms
+2025-11-27 11:15:13.059 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:13.064 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.4119ms
+2025-11-27 11:15:13.065 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:13.075 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:13.078 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:13.083 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:13.086 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 4.1017ms
+2025-11-27 11:15:13.089 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:13.091 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 25.8789ms
+2025-11-27 11:15:13.226 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:13.231 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.7534ms
+2025-11-27 11:15:13.231 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:13.238 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:13.241 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:13.246 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:13.249 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 4.2737ms
+2025-11-27 11:15:13.252 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:13.254 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 22.3433ms
+2025-11-27 11:15:53.387 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:53.391 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.5677ms
+2025-11-27 11:15:53.392 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:15:53.400 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:53.401 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:15:53.405 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:15:53.407 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 2.9603ms
+2025-11-27 11:15:53.408 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:15:53.409 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 16.9981ms
+2025-11-27 11:16:07.211 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:16:07.216 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.1082ms
+2025-11-27 11:16:07.217 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:16:07.227 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:16:07.230 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:16:07.234 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:16:07.240 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 7.0552ms
+2025-11-27 11:16:07.243 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:16:07.245 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 28.0862ms
+2025-11-27 11:16:08.155 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:16:08.160 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.9725ms
+2025-11-27 11:16:08.161 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:16:08.171 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:16:08.174 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:16:08.179 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-11-27 11:16:08.183 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 5.608ms
+2025-11-27 11:16:08.185 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:16:08.189 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/problem+json; charset=utf-8 27.746ms
+2025-11-27 11:16:25.076 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - null null
+2025-11-27 11:16:25.076 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - null null
+2025-11-27 11:16:25.091 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - 307 0 null 14.8539ms
+2025-11-27 11:16:25.091 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - 307 0 null 14.9122ms
+2025-11-27 11:16:25.102 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - null null
+2025-11-27 11:16:25.103 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - null null
+2025-11-27 11:16:25.108 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - 404 0 null 6.1793ms
+2025-11-27 11:16:25.111 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - 404 0 null 7.5681ms
+2025-11-27 11:16:25.118 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/reviews, Response status code: 404
+2025-11-27 11:16:25.121 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/my-reviews, Response status code: 404
+2025-11-27 11:19:28.427 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:19:28.432 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/login - 307 0 null 4.9261ms
+2025-11-27 11:19:28.512 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 11:19:28.515 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:28.516 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:19:28.520 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 11:19:28.595 -04:00 [INF] Executed DbCommand (22ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:19:29.348 -04:00 [INF] Executed DbCommand (24ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 11:19:30.132 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 11:19:30.134 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3
+2025-11-27 11:19:30.139 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 11:19:30.145 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1626.0465ms
+2025-11-27 11:19:30.148 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:30.153 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1641.4336ms
+2025-11-27 11:19:53.064 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:19:53.069 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 5.3848ms
+2025-11-27 11:19:53.072 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:19:53.083 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:53.085 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:19:53.096 -04:00 [INF] OTP verification for email: miguelpoma2007@gmail.com
+2025-11-27 11:19:53.104 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:19:53.206 -04:00 [INF] Executed DbCommand (14ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 11:19:53.242 -04:00 [INF] Executed DbCommand (13ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 11:19:53.292 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 11:19:53.341 -04:00 [INF] User Miguel3 logged in successfully
+2025-11-27 11:19:53.343 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 11:19:53.351 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 262.7735ms
+2025-11-27 11:19:53.354 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:53.356 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 283.7009ms
+2025-11-27 11:19:59.027 -04:00 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:19:59.032 -04:00 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/auth/verify-otp - 307 0 null 4.8571ms
+2025-11-27 11:19:59.033 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 11:19:59.042 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:59.046 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 11:19:59.053 -04:00 [INF] OTP verification for email: miguelpoma2007@gmail.com
+2025-11-27 11:19:59.059 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 11:19:59.068 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 11:19:59.074 -04:00 [WRN] Invalid OTP attempt for user Miguel3
+2025-11-27 11:19:59.076 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 11:19:59.079 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 26.9251ms
+2025-11-27 11:19:59.081 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 11:19:59.083 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/json; charset=utf-8 49.8456ms

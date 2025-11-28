@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Avalonia UI -->
+    <PackageReference Include="Avalonia" Version="11.0.6" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.0.6" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.0.6" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.0.6" />
+    
+    <!-- Material Icons -->
+    <PackageReference Include="Material.Icons.Avalonia" Version="2.1.9" />
+
+    <!-- Community Toolkit MVVM -->
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.1" />
+
+    <!-- HTTP Client -->
+    <PackageReference Include="System.Net.Http.Json" Version="7.0.1" />
+    
+    <!-- JSON Serialization (versión segura) -->
+    <PackageReference Include="System.Text.Json" Version="7.0.3" />
+
+    <!-- Audio -->
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    
+    <!-- Metadatos de audio -->
+    <PackageReference Include="TagLibSharp" Version="2.3.0" />
+
+    <!-- Inyección de dependencias -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="7.0.0" />
+  </ItemGroup>
+</Project>

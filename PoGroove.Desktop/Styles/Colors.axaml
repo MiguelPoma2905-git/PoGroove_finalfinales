@@ -1,0 +1,45 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <Style>
+        <Style.Resources>
+            <!-- Paleta PoGroove - Azul Marino Dominante con Verde Turquesa -->
+            <SolidColorBrush x:Key="PrimaryBackground">#0F172A</SolidColorBrush>
+            <SolidColorBrush x:Key="SecondaryBackground">#1E293B</SolidColorBrush>
+            <SolidColorBrush x:Key="TertiaryBackground">#334155</SolidColorBrush>
+            <SolidColorBrush x:Key="AccentColor">#0D9488</SolidColorBrush>
+            <SolidColorBrush x:Key="AccentSecondary">#14B8A6</SolidColorBrush>
+            <SolidColorBrush x:Key="HighlightColor">#475569</SolidColorBrush>
+            <SolidColorBrush x:Key="LightAccent">#2DD4BF</SolidColorBrush>
+            
+            <!-- Texto -->
+            <SolidColorBrush x:Key="TextPrimary">#F8FAFC</SolidColorBrush>
+            <SolidColorBrush x:Key="TextSecondary">#CBD5E1</SolidColorBrush>
+            <SolidColorBrush x:Key="TextMuted">#64748B</SolidColorBrush>
+            <SolidColorBrush x:Key="TextAccent">#2DD4BF</SolidColorBrush>
+            
+            <!-- Estados -->
+            <SolidColorBrush x:Key="HoverColor">#374151</SolidColorBrush>
+            <SolidColorBrush x:Key="PressedColor">#4B5563</SolidColorBrush>
+            <SolidColorBrush x:Key="BorderColor">#374151</SolidColorBrush>
+            <SolidColorBrush x:Key="SuccessColor">#10B981</SolidColorBrush>
+            <SolidColorBrush x:Key="WarningColor">#F59E0B</SolidColorBrush>
+            <SolidColorBrush x:Key="ErrorColor">#EF4444</SolidColorBrush>
+            
+            <!-- Gradientes -->
+            <LinearGradientBrush x:Key="PrimaryGradient" StartPoint="0%,0%" EndPoint="100%,100%">
+                <GradientStop Color="#0F172A" Offset="0"/>
+                <GradientStop Color="#1E293B" Offset="1"/>
+            </LinearGradientBrush>
+            
+            <LinearGradientBrush x:Key="AccentGradient" StartPoint="0%,0%" EndPoint="100%,100%">
+                <GradientStop Color="#0D9488" Offset="0"/>
+                <GradientStop Color="#14B8A6" Offset="0.5"/>
+                <GradientStop Color="#2DD4BF" Offset="1"/>
+            </LinearGradientBrush>
+
+            <!-- Sombra para cards -->
+            <SolidColorBrush x:Key="CardShadow">#00000040</SolidColorBrush>
+        </Style.Resources>
+    </Style>
+</Styles>

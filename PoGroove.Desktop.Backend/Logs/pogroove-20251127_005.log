@@ -1,0 +1,1165 @@
+2025-11-27 20:31:58.725 -04:00 [INF] Executed DbCommand (45ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:31:58.801 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 20:31:58.864 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:31:58.916 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:31:58.917 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 20:31:58.929 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-27 20:31:58.948 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-27 20:31:59.044 -04:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:7000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2025-11-27 20:35:55.691 -04:00 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:35:55.755 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 20:35:55.829 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:35:55.899 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-27 20:35:55.902 -04:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-27 20:35:55.911 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-27 20:35:55.930 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-27 20:35:56.012 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-27 20:35:56.014 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-27 20:35:56.016 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-27 20:35:56.017 -04:00 [INF] Hosting environment: Development
+2025-11-27 20:35:56.018 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\poGroove.Desktop.Backend
+2025-11-27 20:36:21.410 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:36:21.459 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:36:21.476 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:36:21.528 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:36:21.724 -04:00 [WRN] Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+2025-11-27 20:36:21.782 -04:00 [INF] Executed DbCommand (26ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:36:22.834 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:36:22.836 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:36:22.847 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:36:22.852 -04:00 [INF] Generated OTP: 614482
+2025-11-27 20:36:22.983 -04:00 [INF] Executed DbCommand (16ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:36:23.010 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 614482, Expires: "2025-11-28T00:46:22.8543091Z"
+2025-11-27 20:36:23.851 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:36:23.869 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 614482
+2025-11-27 20:36:23.871 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 614482
+2025-11-27 20:36:23.882 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:36:23.904 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 2418.2886ms
+2025-11-27 20:36:23.910 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:36:23.919 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 2509.537ms
+2025-11-27 20:36:59.216 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:36:59.227 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:36:59.238 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:36:59.319 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 899562
+2025-11-27 20:36:59.325 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:36:59.333 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:36:59.339 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 614482
+2025-11-27 20:36:59.344 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '899562', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:36:59.3437206Z", IsUsed: false, IsActive: true
+2025-11-27 20:36:59.348 -04:00 [INF] OTP Validation - Provided: '899562', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:36:59.3480817Z"
+2025-11-27 20:36:59.356 -04:00 [DBG] OTP Normalization - Original: '899562', Normalized: '899562'
+2025-11-27 20:36:59.359 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:36:59.360 -04:00 [INF] OTP Normalized Comparison - Provided: '899562', Stored: '614482'
+2025-11-27 20:36:59.361 -04:00 [WRN] OTP comparison failed - Provided: '899562' != Stored: '614482'
+2025-11-27 20:36:59.362 -04:00 [DBG] OTP Normalization - Original: '899562', Normalized: '899562'
+2025-11-27 20:36:59.363 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:36:59.364 -04:00 [WRN] OTP validation failed for user 3. Provided: '899562', Stored: '614482', NormalizedProvided: '899562', NormalizedStored: '614482'
+2025-11-27 20:36:59.367 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:36:59.376 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 131.5ms
+2025-11-27 20:36:59.377 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:36:59.379 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/json; charset=utf-8 162.6976ms
+2025-11-27 20:37:04.699 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:37:04.703 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:37:04.718 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:37:04.743 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 899562
+2025-11-27 20:37:04.750 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:37:04.760 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:37:04.764 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 614482
+2025-11-27 20:37:04.766 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '899562', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:37:04.7668177Z", IsUsed: false, IsActive: true
+2025-11-27 20:37:04.769 -04:00 [INF] OTP Validation - Provided: '899562', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:37:04.7699275Z"
+2025-11-27 20:37:04.771 -04:00 [DBG] OTP Normalization - Original: '899562', Normalized: '899562'
+2025-11-27 20:37:04.773 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:37:04.774 -04:00 [INF] OTP Normalized Comparison - Provided: '899562', Stored: '614482'
+2025-11-27 20:37:04.775 -04:00 [WRN] OTP comparison failed - Provided: '899562' != Stored: '614482'
+2025-11-27 20:37:04.776 -04:00 [DBG] OTP Normalization - Original: '899562', Normalized: '899562'
+2025-11-27 20:37:04.778 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:37:04.779 -04:00 [WRN] OTP validation failed for user 3. Provided: '899562', Stored: '614482', NormalizedProvided: '899562', NormalizedStored: '614482'
+2025-11-27 20:37:04.782 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:37:04.785 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 54.8486ms
+2025-11-27 20:37:04.787 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:37:04.790 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/json; charset=utf-8 90.8328ms
+2025-11-27 20:37:42.849 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:37:42.921 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:37:42.922 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:37:42.931 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 614482
+2025-11-27 20:37:42.943 -04:00 [INF] Executed DbCommand (11ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:37:42.953 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:37:42.967 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 614482
+2025-11-27 20:37:42.969 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '614482', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:37:42.9689975Z", IsUsed: false, IsActive: true
+2025-11-27 20:37:42.974 -04:00 [INF] OTP Validation - Provided: '614482', Stored: '614482', Expiry: "2025-11-28T00:46:22.8543090Z", Now: "2025-11-28T00:37:42.9745012Z"
+2025-11-27 20:37:42.976 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:37:42.979 -04:00 [DBG] OTP Normalization - Original: '614482', Normalized: '614482'
+2025-11-27 20:37:42.980 -04:00 [INF] OTP Normalized Comparison - Provided: '614482', Stored: '614482'
+2025-11-27 20:37:42.981 -04:00 [INF] OTP validation successful
+2025-11-27 20:37:43.001 -04:00 [INF] Executed DbCommand (12ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:37:43.022 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:37:43.048 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:37:43.050 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:37:43.056 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 126.6922ms
+2025-11-27 20:37:43.057 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:37:43.059 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 209.3194ms
+2025-11-27 20:37:43.065 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:37:43.106 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 40.1902ms
+2025-11-27 20:37:43.109 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:46:33.401 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:46:33.414 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:46:33.422 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:46:33.463 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:46:33.746 -04:00 [INF] Executed DbCommand (54ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:46:34.477 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:46:34.479 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:46:34.485 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:46:34.488 -04:00 [INF] Generated OTP: 315040
+2025-11-27 20:46:34.509 -04:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:46:34.515 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 315040, Expires: "2025-11-28T00:56:34.4902879Z"
+2025-11-27 20:46:35.342 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:46:35.363 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 315040
+2025-11-27 20:46:35.364 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 315040
+2025-11-27 20:46:35.373 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:46:35.377 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1950.8639ms
+2025-11-27 20:46:35.407 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:46:35.409 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 2010.1492ms
+2025-11-27 20:46:58.363 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:46:58.391 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:46:58.403 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:46:58.425 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 315040
+2025-11-27 20:46:58.441 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:46:58.455 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:46:58.457 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 315040
+2025-11-27 20:46:58.459 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '315040', Stored: '315040', Expiry: "2025-11-28T00:56:34.4902870Z", Now: "2025-11-28T00:46:58.4593051Z", IsUsed: false, IsActive: true
+2025-11-27 20:46:58.465 -04:00 [INF] OTP Validation - Provided: '315040', Stored: '315040', Expiry: "2025-11-28T00:56:34.4902870Z", Now: "2025-11-28T00:46:58.4655469Z"
+2025-11-27 20:46:58.473 -04:00 [DBG] OTP Normalization - Original: '315040', Normalized: '315040'
+2025-11-27 20:46:58.476 -04:00 [DBG] OTP Normalization - Original: '315040', Normalized: '315040'
+2025-11-27 20:46:58.477 -04:00 [INF] OTP Normalized Comparison - Provided: '315040', Stored: '315040'
+2025-11-27 20:46:58.479 -04:00 [INF] OTP validation successful
+2025-11-27 20:46:58.484 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:46:58.491 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:46:58.496 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:46:58.497 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:46:58.499 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 81.3259ms
+2025-11-27 20:46:58.500 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:46:58.501 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 137.9152ms
+2025-11-27 20:46:58.507 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:46:58.515 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 8.5221ms
+2025-11-27 20:46:58.520 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:46:58.634 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:46:58.637 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 2.7269ms
+2025-11-27 20:46:58.639 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:07.396 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:07.407 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 10.5558ms
+2025-11-27 20:47:07.412 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:08.678 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:08.702 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 24.0287ms
+2025-11-27 20:47:08.706 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:10.675 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:10.683 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 7.5964ms
+2025-11-27 20:47:10.727 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:12.227 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - null null
+2025-11-27 20:47:12.227 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:12.234 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 7.1126ms
+2025-11-27 20:47:12.238 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:12.227 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - null null
+2025-11-27 20:47:12.280 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - 307 0 null 53.8359ms
+2025-11-27 20:47:12.295 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - 307 0 null 67.7336ms
+2025-11-27 20:47:12.305 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - null null
+2025-11-27 20:47:12.319 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - 404 0 null 14.1385ms
+2025-11-27 20:47:12.313 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - null null
+2025-11-27 20:47:12.326 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/reviews, Response status code: 404
+2025-11-27 20:47:12.330 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - 404 0 null 17.01ms
+2025-11-27 20:47:12.335 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/my-reviews, Response status code: 404
+2025-11-27 20:47:15.314 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:15.329 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 14.3674ms
+2025-11-27 20:47:15.374 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:23.863 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:23.871 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 7.8915ms
+2025-11-27 20:47:23.902 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:24.804 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:24.813 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 8.822ms
+2025-11-27 20:47:24.822 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:24.955 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:24.958 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 2.8938ms
+2025-11-27 20:47:24.965 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:25.083 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:25.088 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 5.3576ms
+2025-11-27 20:47:25.090 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:25.202 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:47:25.208 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 6.1859ms
+2025-11-27 20:47:25.212 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:47:27.249 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:47:27.259 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:47:27.267 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:47:27.273 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 315040
+2025-11-27 20:47:27.278 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:47:27.288 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:47:27.301 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:47:27.312 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '315040', Stored: 'null', Expiry: null, Now: "2025-11-28T00:47:27.3123846Z", IsUsed: null, IsActive: null
+2025-11-27 20:47:27.315 -04:00 [WRN] No valid OTP found for user 3
+2025-11-27 20:47:27.318 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:47:27.321 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 48.8837ms
+2025-11-27 20:47:27.323 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:47:27.325 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/json; charset=utf-8 75.9757ms
+2025-11-27 20:47:29.730 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:47:29.768 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:47:29.778 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:47:29.822 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 315040
+2025-11-27 20:47:29.837 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:47:29.845 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:47:29.852 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:47:29.859 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '315040', Stored: 'null', Expiry: null, Now: "2025-11-28T00:47:29.8597594Z", IsUsed: null, IsActive: null
+2025-11-27 20:47:29.869 -04:00 [WRN] No valid OTP found for user 3
+2025-11-27 20:47:29.870 -04:00 [INF] Executing BadRequestObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:47:29.876 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 54.8286ms
+2025-11-27 20:47:29.901 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:47:29.903 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 400 null application/json; charset=utf-8 172.3779ms
+2025-11-27 20:51:29.480 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:51:29.483 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:51:29.485 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:51:29.491 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:51:29.497 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:51:30.133 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:51:30.138 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:51:30.143 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:51:30.145 -04:00 [INF] Generated OTP: 139439
+2025-11-27 20:51:30.152 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:51:30.157 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 139439, Expires: "2025-11-28T01:01:30.1466707Z"
+2025-11-27 20:51:31.135 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:51:31.137 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 139439
+2025-11-27 20:51:31.139 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 139439
+2025-11-27 20:51:31.143 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:51:31.151 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1664.0287ms
+2025-11-27 20:51:31.172 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:51:31.180 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1700.5217ms
+2025-11-27 20:52:43.063 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:52:43.100 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:52:43.102 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:52:43.119 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 139439
+2025-11-27 20:52:43.214 -04:00 [INF] Executed DbCommand (23ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:52:43.221 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:52:43.223 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 139439
+2025-11-27 20:52:43.225 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '139439', Stored: '139439', Expiry: "2025-11-28T01:01:30.1466700Z", Now: "2025-11-28T00:52:43.2250259Z", IsUsed: false, IsActive: true
+2025-11-27 20:52:43.230 -04:00 [INF] OTP Validation - Provided: '139439', Stored: '139439', Expiry: "2025-11-28T01:01:30.1466700Z", Now: "2025-11-28T00:52:43.2308182Z"
+2025-11-27 20:52:43.232 -04:00 [DBG] OTP Normalization - Original: '139439', Normalized: '139439'
+2025-11-27 20:52:43.239 -04:00 [DBG] OTP Normalization - Original: '139439', Normalized: '139439'
+2025-11-27 20:52:43.246 -04:00 [INF] OTP Normalized Comparison - Provided: '139439', Stored: '139439'
+2025-11-27 20:52:43.259 -04:00 [INF] OTP validation successful
+2025-11-27 20:52:43.265 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:52:43.271 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:52:43.273 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:52:43.276 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:52:43.278 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 162.1046ms
+2025-11-27 20:52:43.283 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:52:43.284 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 221.0467ms
+2025-11-27 20:52:43.287 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:52:43.293 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 5.8024ms
+2025-11-27 20:52:43.299 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:52:43.619 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:52:43.634 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 14.5323ms
+2025-11-27 20:52:43.638 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:53:44.684 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:53:44.686 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:53:44.689 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:53:44.692 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:53:44.705 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:53:45.421 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:53:45.423 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:53:45.427 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:53:45.433 -04:00 [INF] Generated OTP: 550955
+2025-11-27 20:53:45.439 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:53:45.442 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 550955, Expires: "2025-11-28T01:03:45.4352603Z"
+2025-11-27 20:53:46.307 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:53:46.310 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 550955
+2025-11-27 20:53:46.317 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 550955
+2025-11-27 20:53:46.322 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:53:46.325 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1633.7422ms
+2025-11-27 20:53:46.330 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:53:46.332 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1647.9636ms
+2025-11-27 20:53:56.721 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:53:56.731 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:53:56.734 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:53:56.739 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 550955
+2025-11-27 20:53:56.746 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:53:56.761 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:53:56.769 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 550955
+2025-11-27 20:53:56.770 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '550955', Stored: '550955', Expiry: "2025-11-28T01:03:45.4352600Z", Now: "2025-11-28T00:53:56.7708530Z", IsUsed: false, IsActive: true
+2025-11-27 20:53:56.776 -04:00 [INF] OTP Validation - Provided: '550955', Stored: '550955', Expiry: "2025-11-28T01:03:45.4352600Z", Now: "2025-11-28T00:53:56.7764877Z"
+2025-11-27 20:53:56.781 -04:00 [DBG] OTP Normalization - Original: '550955', Normalized: '550955'
+2025-11-27 20:53:56.784 -04:00 [DBG] OTP Normalization - Original: '550955', Normalized: '550955'
+2025-11-27 20:53:56.788 -04:00 [INF] OTP Normalized Comparison - Provided: '550955', Stored: '550955'
+2025-11-27 20:53:56.790 -04:00 [INF] OTP validation successful
+2025-11-27 20:53:56.797 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:53:56.818 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:53:56.825 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:53:56.830 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:53:56.832 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 95.0605ms
+2025-11-27 20:53:56.839 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:53:56.844 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 123.0101ms
+2025-11-27 20:53:56.852 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:53:56.858 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 5.7434ms
+2025-11-27 20:53:56.865 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:53:57.248 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/auth/me - null null
+2025-11-27 20:53:57.269 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/auth/me - 404 0 null 21.3401ms
+2025-11-27 20:53:57.277 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/auth/me, Response status code: 404
+2025-11-27 20:56:37.268 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:56:37.271 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:56:37.274 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:56:37.277 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:56:37.280 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:56:37.915 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:56:37.917 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:56:37.928 -04:00 [INF] Executed DbCommand (10ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:56:37.930 -04:00 [INF] Generated OTP: 336161
+2025-11-27 20:56:37.933 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:56:37.938 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 336161, Expires: "2025-11-28T01:06:37.9316053Z"
+2025-11-27 20:56:38.657 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:56:38.672 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 336161
+2025-11-27 20:56:38.673 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 336161
+2025-11-27 20:56:38.674 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:56:38.675 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1399.0952ms
+2025-11-27 20:56:38.693 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:56:38.693 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1425.0089ms
+2025-11-27 20:56:53.285 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:56:53.290 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:56:53.295 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:56:53.342 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 336161
+2025-11-27 20:56:53.352 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:56:53.357 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:56:53.363 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 336161
+2025-11-27 20:56:53.367 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '336161', Stored: '336161', Expiry: "2025-11-28T01:06:37.9316050Z", Now: "2025-11-28T00:56:53.3674617Z", IsUsed: false, IsActive: true
+2025-11-27 20:56:53.374 -04:00 [INF] OTP Validation - Provided: '336161', Stored: '336161', Expiry: "2025-11-28T01:06:37.9316050Z", Now: "2025-11-28T00:56:53.3747116Z"
+2025-11-27 20:56:53.376 -04:00 [DBG] OTP Normalization - Original: '336161', Normalized: '336161'
+2025-11-27 20:56:53.377 -04:00 [DBG] OTP Normalization - Original: '336161', Normalized: '336161'
+2025-11-27 20:56:53.381 -04:00 [INF] OTP Normalized Comparison - Provided: '336161', Stored: '336161'
+2025-11-27 20:56:53.383 -04:00 [INF] OTP validation successful
+2025-11-27 20:56:53.390 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:56:53.397 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:56:53.405 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:56:53.409 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:56:53.411 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 72.0796ms
+2025-11-27 20:56:53.414 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:56:53.416 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 131.377ms
+2025-11-27 20:58:27.064 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 20:58:27.069 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:58:27.070 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:58:27.074 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 20:58:27.143 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:58:27.903 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:58:27.904 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 20:58:27.907 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 20:58:27.910 -04:00 [INF] Generated OTP: 178373
+2025-11-27 20:58:27.914 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 20:58:27.934 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 178373, Expires: "2025-11-28T01:08:27.9107658Z"
+2025-11-27 20:58:29.024 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 20:58:29.026 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 178373
+2025-11-27 20:58:29.030 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 178373
+2025-11-27 20:58:29.033 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 20:58:29.039 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1966.6484ms
+2025-11-27 20:58:29.044 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 20:58:29.048 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1983.0562ms
+2025-11-27 20:59:00.598 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 20:59:00.601 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:59:00.603 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 20:59:00.611 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 178373
+2025-11-27 20:59:00.618 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 20:59:00.646 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 20:59:00.660 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 178373
+2025-11-27 20:59:00.664 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '178373', Stored: '178373', Expiry: "2025-11-28T01:08:27.9107650Z", Now: "2025-11-28T00:59:00.6644564Z", IsUsed: false, IsActive: true
+2025-11-27 20:59:00.670 -04:00 [INF] OTP Validation - Provided: '178373', Stored: '178373', Expiry: "2025-11-28T01:08:27.9107650Z", Now: "2025-11-28T00:59:00.6682248Z"
+2025-11-27 20:59:00.672 -04:00 [DBG] OTP Normalization - Original: '178373', Normalized: '178373'
+2025-11-27 20:59:00.673 -04:00 [DBG] OTP Normalization - Original: '178373', Normalized: '178373'
+2025-11-27 20:59:00.674 -04:00 [INF] OTP Normalized Comparison - Provided: '178373', Stored: '178373'
+2025-11-27 20:59:00.679 -04:00 [INF] OTP validation successful
+2025-11-27 20:59:00.685 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 20:59:00.695 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 20:59:00.700 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 20:59:00.702 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 20:59:00.704 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 99.9479ms
+2025-11-27 20:59:00.706 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 20:59:00.707 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 109.3279ms
+2025-11-27 21:10:16.004 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 21:10:16.011 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:10:16.015 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:10:16.038 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 21:10:16.115 -04:00 [INF] Executed DbCommand (11ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:10:17.411 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:10:17.415 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 21:10:17.420 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 21:10:17.427 -04:00 [INF] Generated OTP: 414272
+2025-11-27 21:10:17.441 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 21:10:17.449 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 414272, Expires: "2025-11-28T01:20:17.4312772Z"
+2025-11-27 21:10:18.106 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 21:10:18.108 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 414272
+2025-11-27 21:10:18.111 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 414272
+2025-11-27 21:10:18.118 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 21:10:18.123 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 2103.1954ms
+2025-11-27 21:10:18.130 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:10:18.136 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 2131.8197ms
+2025-11-27 21:10:35.799 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 21:10:35.810 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:10:35.814 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:10:35.826 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 414272
+2025-11-27 21:10:35.836 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:10:35.867 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:10:35.915 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 414272
+2025-11-27 21:10:35.918 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '414272', Stored: '414272', Expiry: "2025-11-28T01:20:17.4312770Z", Now: "2025-11-28T01:10:35.9180649Z", IsUsed: false, IsActive: true
+2025-11-27 21:10:35.923 -04:00 [INF] OTP Validation - Provided: '414272', Stored: '414272', Expiry: "2025-11-28T01:20:17.4312770Z", Now: "2025-11-28T01:10:35.9234688Z"
+2025-11-27 21:10:35.927 -04:00 [DBG] OTP Normalization - Original: '414272', Normalized: '414272'
+2025-11-27 21:10:35.931 -04:00 [DBG] OTP Normalization - Original: '414272', Normalized: '414272'
+2025-11-27 21:10:35.933 -04:00 [INF] OTP Normalized Comparison - Provided: '414272', Stored: '414272'
+2025-11-27 21:10:35.936 -04:00 [INF] OTP validation successful
+2025-11-27 21:10:35.945 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 21:10:35.954 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 21:10:35.960 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 21:10:35.962 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 21:10:35.967 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 145.576ms
+2025-11-27 21:10:35.970 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:10:35.974 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 174.9656ms
+2025-11-27 21:15:44.897 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 21:15:44.902 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:15:44.904 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:15:44.912 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 21:15:44.969 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:15:45.648 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:15:45.650 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 21:15:45.653 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 21:15:45.657 -04:00 [INF] Generated OTP: 580368
+2025-11-27 21:15:45.668 -04:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 21:15:45.670 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 580368, Expires: "2025-11-28T01:25:45.6577085Z"
+2025-11-27 21:15:46.457 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 21:15:46.459 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 580368
+2025-11-27 21:15:46.460 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 580368
+2025-11-27 21:15:46.462 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 21:15:46.465 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1559.4204ms
+2025-11-27 21:15:46.479 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:15:46.481 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1583.2818ms
+2025-11-27 21:16:02.947 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 21:16:02.953 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:16:02.955 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:16:02.983 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 580368
+2025-11-27 21:16:03.003 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:16:03.016 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:16:03.018 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 580368
+2025-11-27 21:16:03.020 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '580368', Stored: '580368', Expiry: "2025-11-28T01:25:45.6577080Z", Now: "2025-11-28T01:16:03.0203189Z", IsUsed: false, IsActive: true
+2025-11-27 21:16:03.028 -04:00 [INF] OTP Validation - Provided: '580368', Stored: '580368', Expiry: "2025-11-28T01:25:45.6577080Z", Now: "2025-11-28T01:16:03.0286924Z"
+2025-11-27 21:16:03.030 -04:00 [DBG] OTP Normalization - Original: '580368', Normalized: '580368'
+2025-11-27 21:16:03.032 -04:00 [DBG] OTP Normalization - Original: '580368', Normalized: '580368'
+2025-11-27 21:16:03.034 -04:00 [INF] OTP Normalized Comparison - Provided: '580368', Stored: '580368'
+2025-11-27 21:16:03.036 -04:00 [INF] OTP validation successful
+2025-11-27 21:16:03.041 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 21:16:03.049 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 21:16:03.052 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 21:16:03.054 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 21:16:03.056 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 76.1872ms
+2025-11-27 21:16:03.057 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:16:03.061 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 113.9037ms
+2025-11-27 21:22:56.165 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 21:22:56.173 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:22:56.176 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:22:56.197 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 21:22:56.296 -04:00 [INF] Executed DbCommand (21ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:22:56.984 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:22:56.986 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 21:22:56.989 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 21:22:56.993 -04:00 [INF] Generated OTP: 771416
+2025-11-27 21:22:57.003 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 21:22:57.008 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 771416, Expires: "2025-11-28T01:32:56.9953034Z"
+2025-11-27 21:22:57.862 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 21:22:57.866 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 771416
+2025-11-27 21:22:57.869 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 771416
+2025-11-27 21:22:57.872 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 21:22:57.876 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1687.2639ms
+2025-11-27 21:22:57.892 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:22:57.894 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1728.8796ms
+2025-11-27 21:23:19.633 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 21:23:19.636 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:23:19.638 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:23:19.653 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 771416
+2025-11-27 21:23:19.658 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:23:19.663 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:23:19.667 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 771416
+2025-11-27 21:23:19.669 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '771416', Stored: '771416', Expiry: "2025-11-28T01:32:56.9953030Z", Now: "2025-11-28T01:23:19.6695273Z", IsUsed: false, IsActive: true
+2025-11-27 21:23:19.675 -04:00 [INF] OTP Validation - Provided: '771416', Stored: '771416', Expiry: "2025-11-28T01:32:56.9953030Z", Now: "2025-11-28T01:23:19.6755248Z"
+2025-11-27 21:23:19.678 -04:00 [DBG] OTP Normalization - Original: '771416', Normalized: '771416'
+2025-11-27 21:23:19.680 -04:00 [DBG] OTP Normalization - Original: '771416', Normalized: '771416'
+2025-11-27 21:23:19.682 -04:00 [INF] OTP Normalized Comparison - Provided: '771416', Stored: '771416'
+2025-11-27 21:23:19.684 -04:00 [INF] OTP validation successful
+2025-11-27 21:23:19.690 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 21:23:19.698 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 21:23:19.702 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 21:23:19.704 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 21:23:19.710 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 68.9442ms
+2025-11-27 21:23:19.713 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:23:19.716 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 82.7334ms
+2025-11-27 21:34:57.932 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 21:34:57.937 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:34:57.939 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:34:57.945 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 21:34:58.029 -04:00 [INF] Executed DbCommand (30ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:34:58.748 -04:00 [INF] Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:34:58.758 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 21:34:58.762 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 21:34:58.768 -04:00 [INF] Generated OTP: 757224
+2025-11-27 21:34:58.782 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 21:34:58.788 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 757224, Expires: "2025-11-28T01:44:58.7710402Z"
+2025-11-27 21:34:59.725 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 21:34:59.726 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 757224
+2025-11-27 21:34:59.728 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 757224
+2025-11-27 21:34:59.730 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 21:34:59.735 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1794.984ms
+2025-11-27 21:34:59.741 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:34:59.746 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1815.379ms
+2025-11-27 21:35:21.407 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 21:35:21.421 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:35:21.425 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:35:21.440 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 757224
+2025-11-27 21:35:21.447 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:35:21.456 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:35:21.465 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 757224
+2025-11-27 21:35:21.473 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '757224', Stored: '757224', Expiry: "2025-11-28T01:44:58.7710400Z", Now: "2025-11-28T01:35:21.4727311Z", IsUsed: false, IsActive: true
+2025-11-27 21:35:21.485 -04:00 [INF] OTP Validation - Provided: '757224', Stored: '757224', Expiry: "2025-11-28T01:44:58.7710400Z", Now: "2025-11-28T01:35:21.4851702Z"
+2025-11-27 21:35:21.488 -04:00 [DBG] OTP Normalization - Original: '757224', Normalized: '757224'
+2025-11-27 21:35:21.489 -04:00 [DBG] OTP Normalization - Original: '757224', Normalized: '757224'
+2025-11-27 21:35:21.491 -04:00 [INF] OTP Normalized Comparison - Provided: '757224', Stored: '757224'
+2025-11-27 21:35:21.493 -04:00 [INF] OTP validation successful
+2025-11-27 21:35:21.498 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 21:35:21.510 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 21:35:21.514 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 21:35:21.515 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 21:35:21.517 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 78.0938ms
+2025-11-27 21:35:21.519 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:35:21.519 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 112.8467ms
+2025-11-27 21:53:30.277 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/login - application/json; charset=utf-8 null
+2025-11-27 21:53:30.290 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:53:30.297 -04:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.ApiResponse]] Login(PoGroove.Desktop.Backend.Controllers.LoginRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:53:30.322 -04:00 [INF] Login attempt for email: miguelpoma2007@gmail.com
+2025-11-27 21:53:30.457 -04:00 [INF] Executed DbCommand (51ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:53:31.192 -04:00 [INF] Executed DbCommand (5ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:53:31.194 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: false, OTP: null
+2025-11-27 21:53:31.199 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."IsActive"
+2025-11-27 21:53:31.201 -04:00 [INF] Generated OTP: 372113
+2025-11-27 21:53:31.221 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "OtpCodes" ("Code", "CreatedAt", "ExpiresAt", "IsActive", "IsUsed", "UpdatedAt", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6)
+RETURNING "Id";
+2025-11-27 21:53:31.228 -04:00 [INF] OTP saved to database - UserId: 3, OTP: 372113, Expires: "2025-11-28T02:03:31.2047910Z"
+2025-11-27 21:53:32.020 -04:00 [INF] ✅ OTP email sent successfully to miguelpoma2007@gmail.com
+2025-11-27 21:53:32.021 -04:00 [INF] OTP sent successfully to miguelpoma2007@gmail.com for user Miguel3. OTP: 372113
+2025-11-27 21:53:32.023 -04:00 [INF] 🔐 OTP CODE for miguelpoma2007@gmail.com: 372113
+2025-11-27 21:53:32.029 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.ApiResponse'.
+2025-11-27 21:53:32.037 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend) in 1738.8548ms
+2025-11-27 21:53:32.055 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.Login (PoGroove.Desktop.Backend)'
+2025-11-27 21:53:32.058 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/login - 200 null application/json; charset=utf-8 1781.7805ms
+2025-11-27 21:53:52.591 -04:00 [INF] Request starting HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - application/json; charset=utf-8 null
+2025-11-27 21:53:52.595 -04:00 [INF] Executing endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:53:52.596 -04:00 [INF] Route matched with {action = "VerifyOtp", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PoGroove.Desktop.Backend.Controllers.AuthResponse]] VerifyOtp(PoGroove.Desktop.Backend.DTOs.Auth.VerifyOtpRequest) on controller PoGroove.Desktop.Backend.Controllers.AuthController (PoGroove.Desktop.Backend).
+2025-11-27 21:53:52.605 -04:00 [INF] OTP verification attempt for email: miguelpoma2007@gmail.com, provided OTP: 372113
+2025-11-27 21:53:52.611 -04:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CreatedAt", t."Email", t."IsActive", t."IsVerified", t."LastLogin", t."PasswordHash", t."UpdatedAt", t."Username", m."Id", m."Album", m."AlbumArt", m."Artist", m."Bitrate", m."CreatedAt", m."Duration", m."FileFormat", m."FileName", m."FilePath", m."FileSize", m."Genre", m."IsActive", m."SampleRate", m."Title", m."TrackNumber", m."UpdatedAt", m."UserId", m."Year", a."Id", a."AlbumCover", a."AlbumName", a."Artist", a."CreatedAt", a."Genre", a."IsActive", a."IsPublished", a."PublishedAt", a."Rating", a."ReviewText", a."UpdatedAt", a."UserId", e."Id", e."BandsJson", e."CreatedAt", e."IsActive", e."IsDefault", e."Name", e."UpdatedAt", e."UserId"
+FROM (
+    SELECT u."Id", u."CreatedAt", u."Email", u."IsActive", u."IsVerified", u."LastLogin", u."PasswordHash", u."UpdatedAt", u."Username"
+    FROM "Users" AS u
+    WHERE u."Email" = @__email_0 AND u."IsActive"
+    LIMIT 1
+) AS t
+LEFT JOIN "MusicFiles" AS m ON t."Id" = m."UserId"
+LEFT JOIN "AlbumReviews" AS a ON t."Id" = a."UserId"
+LEFT JOIN "EqualizerPresets" AS e ON t."Id" = e."UserId"
+ORDER BY t."Id", m."Id", a."Id"
+2025-11-27 21:53:52.615 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT o."Id", o."Code", o."CreatedAt", o."ExpiresAt", o."IsActive", o."IsUsed", o."UpdatedAt", o."UserId"
+FROM "OtpCodes" AS o
+WHERE o."UserId" = @__userId_0 AND NOT (o."IsUsed") AND o."ExpiresAt" > now() AND o."IsActive"
+ORDER BY o."CreatedAt" DESC
+LIMIT 1
+2025-11-27 21:53:52.618 -04:00 [INF] GetLatestValidOtpAsync - UserId: 3, Found: true, OTP: 372113
+2025-11-27 21:53:52.626 -04:00 [INF] OTP Verification - User: 3, Email: miguelpoma2007@gmail.com, Provided: '372113', Stored: '372113', Expiry: "2025-11-28T02:03:31.2047910Z", Now: "2025-11-28T01:53:52.6264290Z", IsUsed: false, IsActive: true
+2025-11-27 21:53:52.629 -04:00 [INF] OTP Validation - Provided: '372113', Stored: '372113', Expiry: "2025-11-28T02:03:31.2047910Z", Now: "2025-11-28T01:53:52.6291380Z"
+2025-11-27 21:53:52.631 -04:00 [DBG] OTP Normalization - Original: '372113', Normalized: '372113'
+2025-11-27 21:53:52.633 -04:00 [DBG] OTP Normalization - Original: '372113', Normalized: '372113'
+2025-11-27 21:53:52.636 -04:00 [INF] OTP Normalized Comparison - Provided: '372113', Stored: '372113'
+2025-11-27 21:53:52.638 -04:00 [INF] OTP validation successful
+2025-11-27 21:53:52.643 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "OtpCodes" SET "Code" = @p0, "CreatedAt" = @p1, "ExpiresAt" = @p2, "IsActive" = @p3, "IsUsed" = @p4, "UpdatedAt" = @p5, "UserId" = @p6
+WHERE "Id" = @p7;
+2025-11-27 21:53:52.654 -04:00 [INF] Executed DbCommand (3ms) [Parameters=[@p8='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?', @p2='?' (DbType = Boolean), @p3='?' (DbType = Boolean), @p4='?' (DbType = DateTime), @p5='?', @p6='?' (DbType = DateTime), @p7='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Users" SET "CreatedAt" = @p0, "Email" = @p1, "IsActive" = @p2, "IsVerified" = @p3, "LastLogin" = @p4, "PasswordHash" = @p5, "UpdatedAt" = @p6, "Username" = @p7
+WHERE "Id" = @p8;
+2025-11-27 21:53:52.661 -04:00 [INF] User Miguel3 logged in successfully with OTP
+2025-11-27 21:53:52.662 -04:00 [INF] Executing OkObjectResult, writing value of type 'PoGroove.Desktop.Backend.Controllers.AuthResponse'.
+2025-11-27 21:53:52.666 -04:00 [INF] Executed action PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend) in 65.1335ms
+2025-11-27 21:53:52.669 -04:00 [INF] Executed endpoint 'PoGroove.Desktop.Backend.Controllers.AuthController.VerifyOtp (PoGroove.Desktop.Backend)'
+2025-11-27 21:53:52.670 -04:00 [INF] Request finished HTTP/1.1 POST https://localhost:7000/api/auth/verify-otp - 200 null application/json; charset=utf-8 79.3944ms

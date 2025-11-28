@@ -1,0 +1,14 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:PoGroove.Desktop.ViewModels"
+        x:Class="PoGroove.Desktop.Views.LoginWindow"
+        x:DataType="vm:LoginViewModel"
+        Width="480" Height="640" CanResize="False" WindowStartupLocation="CenterOwner"
+        Title="Iniciar sesión"
+        Background="{StaticResource PrimaryBackground}">
+  <Design.PreviewWith>
+    <vm:LoginViewModel/>
+  </Design.PreviewWith>
+
+  <ContentControl Content="{Binding}" />
+</Window>

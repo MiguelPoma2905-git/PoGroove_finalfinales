@@ -1,0 +1,84 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:PoGroove.Desktop.ViewModels"
+             x:Class="PoGroove.Desktop.Views.LoginView"
+             x:DataType="vm:LoginViewModel">
+    
+    <Grid Background="{StaticResource PrimaryBackground}" 
+          HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Border Width="400" Padding="40" CornerRadius="16"
+                Background="{StaticResource SecondaryBackground}"
+                BorderBrush="{StaticResource BorderColor}"
+                BorderThickness="1">
+            <StackPanel Spacing="20">
+                <!-- Logo -->
+                <StackPanel HorizontalAlignment="Center" Spacing="12">
+                    <Border Width="64" Height="64" CornerRadius="12"
+                            Background="{StaticResource AccentGradient}">
+                        <TextBlock Text="PG" FontSize="24" FontWeight="Bold"
+                                 Foreground="White" HorizontalAlignment="Center"
+                                 VerticalAlignment="Center"/>
+                    </Border>
+                    <TextBlock Text="PoGroove" FontSize="28" FontWeight="Bold"
+                             Foreground="{StaticResource TextPrimary}"
+                             HorizontalAlignment="Center"/>
+                    <TextBlock Text="Inicia sesión en tu cuenta"
+                             Foreground="{StaticResource TextSecondary}"
+                             HorizontalAlignment="Center"/>
+                </StackPanel>
+
+                <!-- Formulario Login -->
+                <StackPanel x:Name="LoginForm" IsVisible="{Binding IsOtpStage, Converter={StaticResource InverseBooleanConverter}}" Spacing="16">
+                    <TextBox Classes="modern" Watermark="Email"
+                           Text="{Binding Email}"/>
+                    <TextBox Classes="modern" Watermark="Contraseña" 
+                           PasswordChar="•"
+                           Text="{Binding Password}"/>
+                    
+                    <CheckBox Content="Recordarme" 
+                            IsChecked="{Binding RememberMe}"
+                            Foreground="{StaticResource TextSecondary}"/>
+                    
+                      <Button Classes="primary" Content="Iniciar Sesión"
+                          Command="{Binding LoginCommand}"
+                          IsEnabled="{Binding IsLoading, Converter={StaticResource InverseBooleanConverter}}"/>
+                    
+                    <TextBlock Text="{Binding ErrorMessage}" 
+                             Foreground="{StaticResource ErrorColor}"
+                             TextWrapping="Wrap"/>
+                </StackPanel>
+
+                <!-- Formulario OTP -->
+                <StackPanel x:Name="OtpForm" IsVisible="{Binding IsOtpStage}" Spacing="16">
+                    <TextBlock Text="Verificación de dos factores"
+                             Foreground="{StaticResource TextPrimary}"
+                             FontWeight="SemiBold" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Hemos enviado un código de 6 dígitos a tu email"
+                             Foreground="{StaticResource TextSecondary}"
+                             TextWrapping="Wrap" HorizontalAlignment="Center"/>
+                    
+                    <TextBox Classes="modern" Watermark="Código OTP"
+                           Text="{Binding OtpCode}" MaxLength="6"/>
+                    
+                      <Button Classes="primary" Content="Verificar Código"
+                          Command="{Binding VerifyOtpCommand}"
+                          IsEnabled="{Binding IsLoading, Converter={StaticResource InverseBooleanConverter}}"/>
+
+                    <TextBlock Text="{Binding ErrorMessage}"
+                             Foreground="{StaticResource ErrorColor}"
+                             TextWrapping="Wrap"/>
+                </StackPanel>
+
+                <!-- Enlaces -->
+                <StackPanel Spacing="8">
+                    <Button Content="¿No tienes cuenta? Regístrate"
+                          Classes="secondary"
+                          Command="{Binding NavigateToRegisterCommand}"/>
+                    <Button Content="Continuar como invitado"
+                          Classes="secondary"
+                          Command="{Binding GuestModeCommand}"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>

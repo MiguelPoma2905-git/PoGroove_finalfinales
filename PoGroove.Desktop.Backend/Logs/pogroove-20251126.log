@@ -1,0 +1,156 @@
+2025-11-26 15:19:29.850 -04:00 [INF] Executed DbCommand (55ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:19:29.937 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:19:30.001 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:19:30.052 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:19:30.055 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:19:30.071 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-26 15:19:30.102 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 15:19:30.273 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-26 15:19:30.274 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-26 15:19:30.276 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 15:19:30.277 -04:00 [INF] Hosting environment: Development
+2025-11-26 15:19:30.278 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\PoGroove.Desktop.Backend
+2025-11-26 15:20:13.760 -04:00 [INF] Application is shutting down...
+2025-11-26 15:32:46.643 -04:00 [INF] Executed DbCommand (57ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:32:46.732 -04:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:32:46.811 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:32:46.870 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:32:46.878 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:32:46.902 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-26 15:32:46.928 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 15:32:47.071 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-26 15:32:47.072 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-26 15:32:47.075 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 15:32:47.075 -04:00 [INF] Hosting environment: Development
+2025-11-26 15:32:47.076 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\PoGroove.Desktop.Backend
+2025-11-26 15:33:05.320 -04:00 [INF] Application is shutting down...
+2025-11-26 15:55:42.744 -04:00 [INF] Executed DbCommand (57ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:55:42.828 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:55:42.911 -04:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:55:43.070 -04:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 15:55:43.077 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 15:55:43.096 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-26 15:55:43.133 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 15:55:43.272 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-26 15:55:43.273 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-26 15:55:43.275 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 15:55:43.276 -04:00 [INF] Hosting environment: Development
+2025-11-26 15:55:43.277 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\PoGroove.Desktop.Backend
+2025-11-26 22:21:10.792 -04:00 [INF] Executed DbCommand (49ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 22:21:10.846 -04:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 22:21:10.900 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 22:21:10.953 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2025-11-26 22:21:10.954 -04:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-11-26 22:21:10.964 -04:00 [INF] No migrations were applied. The database is already up to date.
+2025-11-26 22:21:10.996 -04:00 [INF] User profile is available. Using 'C:\Users\MIGUEL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-26 22:21:11.267 -04:00 [INF] Now listening on: https://localhost:7000
+2025-11-26 22:21:11.268 -04:00 [INF] Now listening on: http://localhost:5000
+2025-11-26 22:21:11.271 -04:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-26 22:21:11.272 -04:00 [INF] Hosting environment: Development
+2025-11-26 22:21:11.272 -04:00 [INF] Content root path: D:\PROYECTOS\PG\PoGroove\PoGroove.Desktop.Backend
+2025-11-26 22:21:37.596 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - null null
+2025-11-26 22:21:37.596 -04:00 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - null null
+2025-11-26 22:21:37.655 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/reviews - 307 0 null 61.1785ms
+2025-11-26 22:21:37.655 -04:00 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/up-high/my-reviews - 307 0 null 61.1768ms
+2025-11-26 22:21:37.755 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - null null
+2025-11-26 22:21:37.755 -04:00 [INF] Request starting HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - null null
+2025-11-26 22:21:37.780 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/reviews - 404 0 null 24.3381ms
+2025-11-26 22:21:37.780 -04:00 [INF] Request finished HTTP/1.1 GET https://localhost:7000/api/up-high/my-reviews - 404 0 null 24.3381ms
+2025-11-26 22:21:37.781 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/my-reviews, Response status code: 404
+2025-11-26 22:21:37.781 -04:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7000/api/up-high/reviews, Response status code: 404
